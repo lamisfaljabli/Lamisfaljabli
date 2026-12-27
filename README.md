@@ -1,23 +1,31 @@
-## Hi there 👋
+## Lamis Aljabli
 
-I'm Lamis. English degree + Holberton bootcamp. Recently graduated and building my path.
+I work where products, people and technology meet: figuring out what users actually need, turning that into clear decisions, and helping a team build and ship it.
 
-- 🔭 Right now focused on marketing
-- 💼 Did a co-op at the Ministry - research, data, presentations, working with different teams
-- 🌱 Have a technical foundation from bootcamp. Planning to deepen coding skills later
-- 🤔 I’m looking for guidance and resources to improve my learning process.
-- 💡 Currently doing McKinsey Forward and learning about Swift.
-- 📫 How to reach me: www.linkedin.com/in/lamis-aljabli
-- 🌠 Fun fact: I like understanding how things work and communicating ideas clearly :D
+My background is in English Language, Literature & Translation, with a technical foundation in programming, databases and web development. I'm comfortable moving between research, writing, design discussions and code.
 
-### Wasl | Blood Donation App
+### What I've worked on
 
-Built with 2 other people over 3 months. Platform to connect blood donors during emergencies.
+**[Wahj (وهج)](https://github.com/Lamisfaljabli/wahj)** · Arabic habit-tracking app for iOS
+Co-founder and publishing lead. I take part in product decisions, coordinate development and testing, prepared the app for the App Store, and look after the landing page.
+Swift · SwiftUI · SwiftData · CloudKit
+[App Store](https://apps.apple.com/us/app/wahj-%D9%88%D9%87%D8%AC/id6841988351) · [wahj.link](https://wahj.link)
 
-I worked on the user interface, testing, and making sure it made sense for people using it.
+**[Wasl (وصل)](https://github.com/Lamisfaljabli/wasl)** · Blood donation platform
+Team project connecting donors, patients and hospitals. I worked on the front-end interface, the user experience and testing.
+React · Flask · MySQL
+[Live demo](https://lamisfaljabli.github.io/wasl/app/) · [Landing page](https://lamisfaljabli.github.io/wasl/)
 
-Learned how to work in a real team, use version control, and think about users.
+**Ministry of Transport and Logistic Services** · Co-op, Strategic Partnerships and International Cooperation
+Research, country profiles, presentations and translation, working across teams.
 
----
+### Tools I work with
 
-Open to GDP and entry-level marketing roles. Building experience in my direction.
+HTML/CSS · Git · Python · Swift
+Earlier work is in my [Holberton repositories](https://github.com/Lamisfaljabli?tab=repositories&q=holbertonschool).
+
+### What interests me
+
+Products that solve real problems, understanding users through research, and communicating clearly between the people who use a product and the people who build it.
+
+[LinkedIn](https://www.linkedin.com/in/lamis-aljabli/)
